@@ -1,0 +1,10 @@
+name = "subleq-lean"
+version = "0.1.0"
+defaultTargets = ["subleq-lean"]
+
+[[lean_lib]]
+name = "SubleqLean"
+
+[[lean_exe]]
+name = "subleq-lean"
+root = "Main"
